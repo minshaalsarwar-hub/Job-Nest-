@@ -1,0 +1,21 @@
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  transition: box-shadow 0.2s;
+}
+.stat-card:hover { box-shadow: var(--shadow-sm); }
+.stat-card__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; }
+.stat-card__label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); }
+.stat-card__icon { font-size: 20px; }
+.stat-card__value { font-size: 26px; font-weight: 700; line-height: 1.1; margin-bottom: 0.3rem; }
+.stat-card__change { font-size: 12px; font-weight: 500; }
+.stat-card__change--up { color: var(--green); }
+.stat-card__change--down { color: var(--red); }
+.stat-card__change--neutral { color: var(--text-muted); }
+.stat-card--blue .stat-card__value { color: var(--blue); }
+.stat-card--green .stat-card__value { color: var(--green); }
+.stat-card--amber .stat-card__value { color: var(--amber); }
+.stat-card--purple .stat-card__value { color: var(--purple); }
+.stat-card--red .stat-card__value { color: var(--red); }

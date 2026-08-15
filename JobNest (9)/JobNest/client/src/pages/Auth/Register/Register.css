@@ -1,0 +1,103 @@
+/* ── Role Selector ── */
+.register__roles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1.25rem; }
+.register__role-btn {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 16px 10px; border-radius: var(--radius-md);
+  border: 2px solid var(--border); background: var(--bg-primary);
+  cursor: pointer; transition: all 0.2s; text-align: center;
+}
+.register__role-btn:hover  { border-color: var(--blue-mid); background: var(--blue-light); }
+.register__role-btn.active { border-color: var(--blue); background: var(--blue-light); }
+.register__role-icon-svg   { color: var(--blue); margin-bottom: 2px; }
+.register__role-label      { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.register__role-sub        { font-size: 11px; color: var(--text-muted); }
+
+/* ── Steps ── */
+.reg__steps { display: flex; align-items: center; margin-bottom: 1.75rem; }
+.reg__step  { display: flex; align-items: center; gap: 6px; flex: 1; }
+.reg__step-dot {
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; flex-shrink: 0;
+  background: var(--bg-tertiary); color: var(--text-muted);
+  border: 2px solid var(--border); transition: all 0.25s;
+}
+.reg__step.active .reg__step-dot { background: var(--blue);  color: #fff; border-color: var(--blue); }
+.reg__step.done   .reg__step-dot { background: var(--green); color: #fff; border-color: var(--green); }
+.reg__step-label  { font-size: 11px; font-weight: 500; color: var(--text-muted); white-space: nowrap; display: none; }
+.reg__step.active .reg__step-label { color: var(--blue); }
+.reg__step.done   .reg__step-label { color: var(--green); }
+.reg__step-line   { flex: 1; height: 2px; background: var(--border); margin: 0 4px; min-width: 12px; }
+@media (min-width: 380px) { .reg__step-label { display: block; } }
+
+/* ── Title ── */
+.reg__title { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+
+/* ── Verify section ── */
+.reg__verify    { text-align: center; }
+.reg__mail-icon { color: var(--blue); margin-bottom: 1rem; }
+
+.reg__verify-desc {
+  font-size: 14px; color: var(--text-secondary);
+  line-height: 1.7; margin-bottom: 1.5rem; text-align: left;
+}
+.reg__send-section { text-align: left; }
+.reg__code-section { text-align: left; }
+
+/* ── Individual digit boxes ── */
+.reg__digit-row {
+  display: flex; gap: 10px; justify-content: center; margin: 0 auto;
+}
+.reg__digit-box {
+  width: 52px; height: 62px;
+  border: 2px solid var(--border); border-radius: var(--radius-md);
+  background: var(--bg-primary); color: var(--text-primary);
+  font-size: 26px; font-weight: 800; text-align: center;
+  outline: none; transition: all 0.15s;
+  font-family: 'Courier New', monospace;
+}
+.reg__digit-box:focus  { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,0.12); }
+.reg__digit-box.filled { border-color: var(--blue); background: var(--blue-light); color: var(--blue); }
+
+/* ── Resend & Back buttons ── */
+.reg__resend-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  width: 100%; margin-top: 10px; padding: 8px;
+  background: none; border: none; color: var(--blue);
+  font-size: 13px; font-weight: 500; cursor: pointer; transition: opacity 0.2s;
+}
+.reg__resend-btn:hover    { opacity: 0.75; }
+.reg__resend-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.reg__back-btn {
+  display: block; margin: 1.25rem auto 0; background: none; border: none;
+  color: var(--text-muted); font-size: 13px; cursor: pointer; transition: color 0.15s;
+}
+.reg__back-btn:hover { color: var(--text-primary); }
+
+/* ── Verified badge ── */
+.reg__verified-msg {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--green-light); color: var(--green);
+  font-size: 14px; font-weight: 600; padding: 10px 18px;
+  border-radius: var(--radius-md); margin-bottom: 1rem;
+}
+
+/* ── Email confirmed (step 3) ── */
+.reg__email-confirmed {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--green-light); border: 1px solid var(--green);
+  border-radius: var(--radius-sm); padding: 10px 14px;
+  font-size: 13px; color: var(--green); margin-bottom: 1.25rem;
+}
+
+/* ── Password strength ── */
+.reg__strength { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.reg__strength-bar { flex: 1; height: 4px; border-radius: 2px; transition: all 0.3s; background: var(--red); }
+.reg__strength-bar.medium { background: var(--amber); }
+.reg__strength-bar.strong { background: var(--green); }
+.reg__strength span { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+
+/* ── Spinner ── */
+@keyframes spin { to { transform: rotate(360deg); } }
+.reg__spin { animation: spin 0.8s linear infinite; }

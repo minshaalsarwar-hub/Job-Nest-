@@ -1,0 +1,23 @@
+.adash__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 1.25rem; }
+.adash__charts { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; }
+.adash__chart-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
+.adash__chart-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.adash__chart-title { font-size: 14px; font-weight: 600; }
+.adash__period-btns { display: flex; gap: 4px; }
+.adash__period-btn { padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); background: transparent; color: var(--text-muted); font-size: 11px; cursor: pointer; transition: all 0.15s; }
+.adash__period-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+.adash__table-section { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.adash__table-toolbar { display: flex; gap: 10px; padding: 1rem; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+.adash__table-wrap { overflow-x: auto; }
+.adash__table { width: 100%; border-collapse: collapse; }
+.adash__table th { padding: 10px 14px; text-align: left; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); background: var(--bg-secondary); border-bottom: 1px solid var(--border); white-space: nowrap; }
+.adash__table td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.adash__table tr:last-child td { border-bottom: none; }
+.adash__table tr:hover td { background: var(--bg-hover); }
+.adash__user-cell { display: flex; align-items: center; gap: 8px; }
+.adash__avatar { width: 30px; height: 30px; border-radius: 50%; background: var(--blue); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+@media (max-width: 1024px) {
+  .adash__stats { grid-template-columns: repeat(2, 1fr); }
+  .adash__charts { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) { .adash__stats { grid-template-columns: 1fr 1fr; } }

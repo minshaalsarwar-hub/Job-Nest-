@@ -1,0 +1,26 @@
+.jsdash__welcome { display: flex; align-items: center; justify-content: space-between; background: linear-gradient(135deg, var(--blue-light), var(--bg-card)); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1.25rem; }
+.jsdash__welcome-name { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.jsdash__welcome-sub { font-size: 13px; color: var(--text-secondary); }
+.jsdash__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 1.25rem; }
+.jsdash__charts { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.jsdash__chart-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
+.jsdash__chart-title { font-size: 14px; font-weight: 600; margin-bottom: 1rem; }
+.jsdash__recent { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.jsdash__section-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem; border-bottom: 1px solid var(--border); font-size: 14px; font-weight: 600; }
+.jsdash__app-row { display: flex; align-items: center; gap: 12px; padding: 12px 1.25rem; border-bottom: 1px solid var(--border); }
+.jsdash__app-row:last-child { border-bottom: none; }
+.jsdash__app-logo { width: 38px; height: 38px; border-radius: 8px; color: #fff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.jsdash__app-info { flex: 1; }
+.jsdash__app-title { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.jsdash__app-company { font-size: 12px; color: var(--text-muted); }
+.jsdash__table-section { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.jsdash__form-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem; max-width: 700px; }
+.jsdash__form-title { font-size: 18px; font-weight: 700; margin-bottom: 1.5rem; }
+.jsdash__form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+.jsdash__resume-box { text-align: center; padding: 2.5rem; border: 2px dashed var(--border); border-radius: var(--radius-lg); }
+@media (max-width: 1024px) {
+  .jsdash__stats { grid-template-columns: repeat(2, 1fr); }
+  .jsdash__charts { grid-template-columns: 1fr; }
+  .jsdash__form-grid { grid-template-columns: 1fr; }
+  .jsdash__welcome { flex-direction: column; gap: 1rem; align-items: flex-start; }
+}
